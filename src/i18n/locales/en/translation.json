@@ -1,0 +1,167 @@
+{
+  "navigation": {
+    "home": "Home",
+    "statistics": "Statistics",
+    "irrigation": "Irrigation",
+    "crops": "Crops",
+    "verticalFarming": "Vertical Farming",
+    "diseases": "Diseases"
+  },
+  "home": {
+    "title": "Jordan Food Security Hub",
+    "subtitle": "Comprehensive insights into Jordan's agricultural landscape, food security initiatives, and sustainable farming innovations for a resilient future.",
+    "exploreStatistics": "Explore Statistics",
+    "browseCrops": "Browse Crops",
+    "stats": {
+      "gdpContribution": "GDP Contribution",
+      "gdpDescription": "Agriculture's contribution to Jordan's economy",
+      "employment": "Employment",
+      "employmentDescription": "People employed in agriculture sector",
+      "globalRanking": "Global Ranking",
+      "globalRankingDescription": "Position in Global Food Security Index"
+    },
+    "features": {
+      "title": "Explore Jordan's Agricultural Landscape",
+      "subtitle": "Discover comprehensive information about Jordan's food security, agricultural practices, and innovative farming solutions.",
+      "agriculturalStatistics": {
+        "title": "Agricultural Statistics",
+        "description": "Comprehensive data on Jordan's agricultural sector and food production"
+      },
+      "irrigationSystems": {
+        "title": "Irrigation Systems",
+        "description": "Modern irrigation techniques and water management solutions"
+      },
+      "cropsPlants": {
+        "title": "Crops & Plants",
+        "description": "Available and rare crops, plants, and agricultural biodiversity"
+      },
+      "verticalFarming": {
+        "title": "Vertical Farming",
+        "description": "Innovative farming solutions for sustainable agriculture"
+      },
+      "plantDiseases": {
+        "title": "Plant Diseases",
+        "description": "Common diseases affecting crops and prevention strategies"
+      },
+      "learnMore": "Learn More"
+    },
+    "cta": {
+      "title": "Ready to Explore?",
+      "subtitle": "Dive deeper into Jordan's agricultural data and discover innovative solutions for sustainable food security.",
+      "startExploring": "Start Exploring"
+    }
+  },
+  "statistics": {
+    "title": "Agricultural Statistics",
+    "subtitle": "Comprehensive data and insights into Jordan's agricultural sector",
+    "overview": "Overview",
+    "agriculture": "Agriculture",
+    "foodSecurity": "Food Security",
+    "waterResources": "Water Resources",
+    "gdpContribution": "GDP Contribution",
+    "totalEmployment": "Total Employment",
+    "maleEmployment": "Male Employment",
+    "femaleEmployment": "Female Employment",
+    "globalRanking": "Global Food Security Index Ranking",
+    "affordability": "Affordability Score",
+    "availability": "Availability Score",
+    "quality": "Quality & Safety Score",
+    "sustainability": "Sustainability & Adaptation Score",
+    "totalWaterResources": "Total Water Resources",
+    "agriculturalWaterUse": "Agricultural Water Use",
+    "waterStress": "Water Stress Level"
+  },
+  "irrigation": {
+    "title": "Irrigation Systems",
+    "subtitle": "Modern irrigation techniques and water management solutions for Jordan",
+    "dripIrrigation": {
+      "title": "Drip Irrigation",
+      "description": "Efficient water delivery system that applies water slowly and directly to plant roots",
+      "advantages": "Advantages",
+      "applications": "Applications"
+    },
+    "sprinklerSystems": {
+      "title": "Sprinkler Systems",
+      "description": "Overhead irrigation method that simulates rainfall",
+      "advantages": "Advantages",
+      "applications": "Applications"
+    },
+    "smartIrrigation": {
+      "title": "Smart Irrigation",
+      "description": "Technology-driven irrigation systems using sensors and automation",
+      "advantages": "Advantages",
+      "applications": "Applications"
+    }
+  },
+  "crops": {
+    "title": "Crops & Plants",
+    "subtitle": "Explore Jordan's agricultural biodiversity and crop varieties",
+    "availableCrops": "Available Crops",
+    "rareCrops": "Rare Crops",
+    "searchPlaceholder": "Search crops...",
+    "filterByType": "Filter by type",
+    "all": "All",
+    "cereals": "Cereals",
+    "vegetables": "Vegetables",
+    "fruits": "Fruits",
+    "legumes": "Legumes",
+    "herbs": "Herbs",
+    "season": "Season",
+    "waterRequirement": "Water Requirement",
+    "soilType": "Soil Type",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low"
+  },
+  "verticalFarming": {
+    "title": "Vertical Farming",
+    "subtitle": "Innovative farming solutions for sustainable agriculture in Jordan",
+    "benefits": "Benefits",
+    "technologies": "Technologies",
+    "applications": "Applications",
+    "spaceEfficiency": "Space Efficiency",
+    "waterConservation": "Water Conservation",
+    "yearRoundProduction": "Year-round Production",
+    "pesticidefree": "Pesticide-free",
+    "hydroponics": "Hydroponics",
+    "aeroponics": "Aeroponics",
+    "ledLighting": "LED Lighting",
+    "climateControl": "Climate Control",
+    "urbanFarming": "Urban Farming",
+    "commercialProduction": "Commercial Production",
+    "research": "Research & Development"
+  },
+  "diseases": {
+    "title": "Plant Diseases",
+    "subtitle": "Common diseases affecting crops in Jordan and prevention strategies",
+    "fungalDiseases": "Fungal Diseases",
+    "bacterialDiseases": "Bacterial Diseases",
+    "viralDiseases": "Viral Diseases",
+    "symptoms": "Symptoms",
+    "prevention": "Prevention",
+    "treatment": "Treatment",
+    "affectedCrops": "Affected Crops"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "noData": "No data available",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "save": "Save",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "export": "Export",
+    "print": "Print",
+    "share": "Share",
+    "language": "Language",
+    "english": "English",
+    "arabic": "العربية"
+  }
+}
+

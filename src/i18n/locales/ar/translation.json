@@ -1,0 +1,167 @@
+{
+  "navigation": {
+    "home": "الرئيسية",
+    "statistics": "الإحصائيات",
+    "irrigation": "الري",
+    "crops": "المحاصيل",
+    "verticalFarming": "الزراعة العمودية",
+    "diseases": "الأمراض"
+  },
+  "home": {
+    "title": "مركز الأمن الغذائي الأردني",
+    "subtitle": "رؤى شاملة حول المشهد الزراعي الأردني ومبادرات الأمن الغذائي والابتكارات الزراعية المستدامة من أجل مستقبل مرن.",
+    "exploreStatistics": "استكشف الإحصائيات",
+    "browseCrops": "تصفح المحاصيل",
+    "stats": {
+      "gdpContribution": "مساهمة الناتج المحلي الإجمالي",
+      "gdpDescription": "مساهمة الزراعة في الاقتصاد الأردني",
+      "employment": "التوظيف",
+      "employmentDescription": "الأشخاص العاملون في القطاع الزراعي",
+      "globalRanking": "التصنيف العالمي",
+      "globalRankingDescription": "الموقع في مؤشر الأمن الغذائي العالمي"
+    },
+    "features": {
+      "title": "استكشف المشهد الزراعي الأردني",
+      "subtitle": "اكتشف معلومات شاملة حول الأمن الغذائي الأردني والممارسات الزراعية والحلول الزراعية المبتكرة.",
+      "agriculturalStatistics": {
+        "title": "الإحصائيات الزراعية",
+        "description": "بيانات شاملة عن القطاع الزراعي الأردني وإنتاج الغذاء"
+      },
+      "irrigationSystems": {
+        "title": "أنظمة الري",
+        "description": "تقنيات الري الحديثة وحلول إدارة المياه"
+      },
+      "cropsPlants": {
+        "title": "المحاصيل والنباتات",
+        "description": "المحاصيل المتاحة والنادرة والنباتات والتنوع البيولوجي الزراعي"
+      },
+      "verticalFarming": {
+        "title": "الزراعة العمودية",
+        "description": "حلول زراعية مبتكرة للزراعة المستدامة"
+      },
+      "plantDiseases": {
+        "title": "أمراض النباتات",
+        "description": "الأمراض الشائعة التي تصيب المحاصيل واستراتيجيات الوقاية"
+      },
+      "learnMore": "تعلم المزيد"
+    },
+    "cta": {
+      "title": "مستعد للاستكشاف؟",
+      "subtitle": "تعمق في البيانات الزراعية الأردنية واكتشف الحلول المبتكرة للأمن الغذائي المستدام.",
+      "startExploring": "ابدأ الاستكشاف"
+    }
+  },
+  "statistics": {
+    "title": "الإحصائيات الزراعية",
+    "subtitle": "بيانات ورؤى شاملة حول القطاع الزراعي الأردني",
+    "overview": "نظرة عامة",
+    "agriculture": "الزراعة",
+    "foodSecurity": "الأمن الغذائي",
+    "waterResources": "الموارد المائية",
+    "gdpContribution": "مساهمة الناتج المحلي الإجمالي",
+    "totalEmployment": "إجمالي التوظيف",
+    "maleEmployment": "توظيف الذكور",
+    "femaleEmployment": "توظيف الإناث",
+    "globalRanking": "ترتيب مؤشر الأمن الغذائي العالمي",
+    "affordability": "نقاط القدرة على تحمل التكاليف",
+    "availability": "نقاط التوفر",
+    "quality": "نقاط الجودة والسلامة",
+    "sustainability": "نقاط الاستدامة والتكيف",
+    "totalWaterResources": "إجمالي الموارد المائية",
+    "agriculturalWaterUse": "استخدام المياه الزراعية",
+    "waterStress": "مستوى ضغط المياه"
+  },
+  "irrigation": {
+    "title": "أنظمة الري",
+    "subtitle": "تقنيات الري الحديثة وحلول إدارة المياه للأردن",
+    "dripIrrigation": {
+      "title": "الري بالتنقيط",
+      "description": "نظام توصيل المياه الفعال الذي يطبق المياه ببطء ومباشرة على جذور النباتات",
+      "advantages": "المزايا",
+      "applications": "التطبيقات"
+    },
+    "sprinklerSystems": {
+      "title": "أنظمة الرش",
+      "description": "طريقة الري العلوية التي تحاكي هطول الأمطار",
+      "advantages": "المزايا",
+      "applications": "التطبيقات"
+    },
+    "smartIrrigation": {
+      "title": "الري الذكي",
+      "description": "أنظمة الري المدفوعة بالتكنولوجيا باستخدام أجهزة الاستشعار والأتمتة",
+      "advantages": "المزايا",
+      "applications": "التطبيقات"
+    }
+  },
+  "crops": {
+    "title": "المحاصيل والنباتات",
+    "subtitle": "استكشف التنوع البيولوجي الزراعي الأردني وأصناف المحاصيل",
+    "availableCrops": "المحاصيل المتاحة",
+    "rareCrops": "المحاصيل النادرة",
+    "searchPlaceholder": "البحث عن المحاصيل...",
+    "filterByType": "تصفية حسب النوع",
+    "all": "الكل",
+    "cereals": "الحبوب",
+    "vegetables": "الخضروات",
+    "fruits": "الفواكه",
+    "legumes": "البقوليات",
+    "herbs": "الأعشاب",
+    "season": "الموسم",
+    "waterRequirement": "متطلبات المياه",
+    "soilType": "نوع التربة",
+    "high": "عالي",
+    "medium": "متوسط",
+    "low": "منخفض"
+  },
+  "verticalFarming": {
+    "title": "الزراعة العمودية",
+    "subtitle": "حلول زراعية مبتكرة للزراعة المستدامة في الأردن",
+    "benefits": "الفوائد",
+    "technologies": "التقنيات",
+    "applications": "التطبيقات",
+    "spaceEfficiency": "كفاءة المساحة",
+    "waterConservation": "المحافظة على المياه",
+    "yearRoundProduction": "الإنتاج على مدار السنة",
+    "pesticidefree": "خالي من المبيدات",
+    "hydroponics": "الزراعة المائية",
+    "aeroponics": "الزراعة الهوائية",
+    "ledLighting": "إضاءة LED",
+    "climateControl": "التحكم في المناخ",
+    "urbanFarming": "الزراعة الحضرية",
+    "commercialProduction": "الإنتاج التجاري",
+    "research": "البحث والتطوير"
+  },
+  "diseases": {
+    "title": "أمراض النباتات",
+    "subtitle": "الأمراض الشائعة التي تصيب المحاصيل في الأردن واستراتيجيات الوقاية",
+    "fungalDiseases": "الأمراض الفطرية",
+    "bacterialDiseases": "الأمراض البكتيرية",
+    "viralDiseases": "الأمراض الفيروسية",
+    "symptoms": "الأعراض",
+    "prevention": "الوقاية",
+    "treatment": "العلاج",
+    "affectedCrops": "المحاصيل المتضررة"
+  },
+  "common": {
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ",
+    "noData": "لا توجد بيانات متاحة",
+    "back": "رجوع",
+    "next": "التالي",
+    "previous": "السابق",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "submit": "إرسال",
+    "search": "بحث",
+    "filter": "تصفية",
+    "sort": "ترتيب",
+    "export": "تصدير",
+    "print": "طباعة",
+    "share": "مشاركة",
+    "language": "اللغة",
+    "english": "English",
+    "arabic": "العربية"
+  }
+}
+

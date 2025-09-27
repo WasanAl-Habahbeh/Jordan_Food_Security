@@ -1,0 +1,209 @@
+{
+  "statistics": {
+    "agriculture": {
+      "gdpContribution": 5.6,
+      "waterConsumption": 51,
+      "cultivatedArea": 2.12,
+      "landholdings": 108000,
+      "animalHoldings": 35000,
+      "employment": {
+        "total": 91000,
+        "permanent": 31000,
+        "seasonal": 6600,
+        "occasional": 53400,
+        "nonJordanian": 76000
+      }
+    },
+    "foodSecurity": {
+      "globalFoodSecurityIndex": 60.4,
+      "globalRanking": 62,
+      "arabRanking": 11,
+      "undernourishment": 8.5,
+      "foodInsecureHouseholds": 3,
+      "vulnerableHouseholds": 53
+    },
+    "water": {
+      "perCapitaAnnual": 100,
+      "globalAverage": 7000,
+      "totalWaterUse": 1.1,
+      "agricultureShare": 51,
+      "municipalShare": 46,
+      "industrialShare": 3
+    }
+  },
+  "irrigationSystems": [
+    {
+      "type": "Groundwater",
+      "percentage": 55,
+      "description": "Primary irrigation source using underground water resources"
+    },
+    {
+      "type": "Surface Water",
+      "percentage": 39,
+      "description": "Irrigation from rivers, dams, and surface water bodies"
+    },
+    {
+      "type": "Treated Wastewater",
+      "percentage": 6,
+      "description": "Recycled and treated wastewater for agricultural use"
+    }
+  ],
+  "crops": {
+    "available": [
+      {
+        "name": "Tomatoes",
+        "type": "Vegetable",
+        "selfSufficiency": 133,
+        "production": 450000,
+        "rarity": "Common"
+      },
+      {
+        "name": "Cucumbers",
+        "type": "Vegetable",
+        "selfSufficiency": 120,
+        "production": 200000,
+        "rarity": "Common"
+      },
+      {
+        "name": "Eggplants",
+        "type": "Vegetable",
+        "selfSufficiency": 110,
+        "production": 150000,
+        "rarity": "Common"
+      },
+      {
+        "name": "Olives",
+        "type": "Fruit",
+        "selfSufficiency": 89,
+        "production": 180000,
+        "rarity": "Common"
+      },
+      {
+        "name": "Wheat",
+        "type": "Cereal",
+        "selfSufficiency": 5.2,
+        "production": 93000,
+        "rarity": "Limited"
+      },
+      {
+        "name": "Barley",
+        "type": "Cereal",
+        "selfSufficiency": 15,
+        "production": 45000,
+        "rarity": "Limited"
+      },
+      {
+        "name": "Medjool Dates",
+        "type": "Fruit",
+        "selfSufficiency": 95,
+        "production": 25000,
+        "rarity": "Rare"
+      },
+      {
+        "name": "Berhi Dates",
+        "type": "Fruit",
+        "selfSufficiency": 90,
+        "production": 15000,
+        "rarity": "Rare"
+      }
+    ]
+  },
+  "plants": {
+    "available": [
+      {
+        "name": "Black Iris",
+        "type": "Flower",
+        "status": "National Flower",
+        "rarity": "Rare"
+      },
+      {
+        "name": "Spanish Nut Iris",
+        "type": "Flower",
+        "status": "Endemic",
+        "rarity": "Rare"
+      },
+      {
+        "name": "White Wormwood",
+        "type": "Herb",
+        "status": "Medicinal",
+        "rarity": "Common"
+      },
+      {
+        "name": "Sea Squill",
+        "type": "Bulb",
+        "status": "Wild",
+        "rarity": "Common"
+      }
+    ]
+  },
+  "verticalFarming": {
+    "techniques": [
+      {
+        "name": "Aeroponics",
+        "waterSavings": 99,
+        "description": "Growing crops without soil using minimal water"
+      },
+      {
+        "name": "Hydroponics",
+        "waterSavings": 90,
+        "description": "Soil-less cultivation using nutrient solutions"
+      },
+      {
+        "name": "Vertical Farming",
+        "waterSavings": 95,
+        "description": "Multi-level indoor farming systems"
+      }
+    ],
+    "companies": [
+      {
+        "name": "iPlant",
+        "type": "Agritech Startup",
+        "focus": "Urban vertical farming"
+      },
+      {
+        "name": "AirFarm",
+        "type": "Innovation Company",
+        "focus": "Inflatable farming systems"
+      }
+    ]
+  },
+  "plantDiseases": [
+    {
+      "name": "Angular Leaf Spot",
+      "affectedCrops": ["Cucumber"],
+      "type": "Bacterial",
+      "severity": "Medium"
+    },
+    {
+      "name": "Tomato Speck",
+      "affectedCrops": ["Tomato"],
+      "type": "Bacterial",
+      "severity": "Medium"
+    },
+    {
+      "name": "Common Blight",
+      "affectedCrops": ["Beans"],
+      "type": "Bacterial",
+      "severity": "High"
+    },
+    {
+      "name": "Crown Gall",
+      "affectedCrops": ["Fruit Trees"],
+      "type": "Bacterial",
+      "severity": "High"
+    },
+    {
+      "name": "Squash Vein Yellowing Virus",
+      "affectedCrops": ["Cucurbits"],
+      "type": "Viral",
+      "severity": "High"
+    },
+    {
+      "name": "Stem Rust",
+      "affectedCrops": ["Barley", "Wheat"],
+      "type": "Fungal",
+      "severity": "High"
+    }
+  ]
+}
+
